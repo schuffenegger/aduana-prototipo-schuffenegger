@@ -23,5 +23,5 @@ Prototipo funcional del sistema web para automatizar trámites en pasos fronteri
 [Prototipo en Figma](https://www.figma.com/make/qIrpGGxTBMK5au0gajN1F0/Prototipo-Aduanas-Terrestres?p=f&t=bErKp2G8hXGNu8Y4-0&fullscreen=1)
 
 ### Documentación
-- [Casos de prueba](documentacion/casos_prueba.xlsx)
-- [Control de cambios](documentacion/control_cambios.md)
+- [Casos de prueba](documentacion/casosPrueba.xlsx)
+- [Control de cambios](documentacion/controlCambios.md)
